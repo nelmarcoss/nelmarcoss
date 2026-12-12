@@ -26,6 +26,15 @@ Mi recorrido empezó con ASIR y mis primeras páginas con HTML y CSS. Hoy combin
 
 NMC Labs es mi espacio para crear aplicaciones, explorar ideas y compartir mi evolución en desarrollo web. Los productos se presentan como proyectos de NMC Labs; detrás sigo estando yo, Nel.
 
+### Explora los proyectos
+
+| Si quieres… | Puedes probar |
+| --- | --- |
+| Gestionar un negocio | [platto](https://platto.nmclabs.dev/) · [puntual](https://puntual.nmclabs.dev/) · [apunto](https://apunto.nmclabs.dev/) · [estancia](https://estancia.nmclabs.dev/) |
+| Organizar equipos, patrimonio o envíos | [amano](https://amano.nmclabs.dev/) · [atlas](https://atlas.nmclabs.dev/) · [tramo](https://tramo.nmclabs.dev/) |
+| Resolver tareas de sistemas | [nodo](https://nodo.nmclabs.dev/) |
+| Ver las primeras webs y sus rediseños | [Evolución de los proyectos](https://nmclabs.dev/#evolucion) |
+
 ## Vista previa
 
 <a href="https://nmclabs.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://nmclabs.dev/profile-preview-dark.png?v=20261118"><img src="https://nmclabs.dev/profile-preview-light.png?v=20261118" alt="NMC Labs: portfolio actual con las nuevas portadas de los proyectos"></picture></a>
@@ -114,7 +123,3 @@ Cada repositorio cuenta su propio alcance: desde ejercicios de aprendizaje hasta
 [Hablemos →](mailto:info@nmclabs.dev)
 
 </div>
-
-## Mantenimiento
-
-Revisado el 19 de noviembre de 2026. Este repositorio no necesita Node ni paquetes npm; se conserva su contenido y su estructura. Las herramientas de los proyectos actuales se documentan en sus respectivos repositorios.
