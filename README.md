@@ -32,7 +32,7 @@ NMC Labs es mi espacio para crear aplicaciones, explorar ideas y compartir mi ev
 | --- | --- |
 | Gestionar un negocio | [platto](https://platto.nmclabs.dev/) · [puntual](https://puntual.nmclabs.dev/) · [apunto](https://apunto.nmclabs.dev/) · [estancia](https://estancia.nmclabs.dev/) |
 | Organizar equipos, patrimonio o envíos | [amano](https://amano.nmclabs.dev/) · [atlas](https://atlas.nmclabs.dev/) · [tramo](https://tramo.nmclabs.dev/) |
-| Organizar intervenciones y pendientes | [Agenda · Beta por invitación](https://agenda.nmclabs.dev/) |
+| Organizar intervenciones y pendientes | [Agenda](https://nmclabs.dev/proyectos/agenda/) · [Probar la demo](https://agenda.nmclabs.dev/demo) |
 | Resolver tareas de sistemas | [nodo](https://nodo.nmclabs.dev/) |
 | Ver las primeras webs y sus rediseños | [Evolución de los proyectos](https://nmclabs.dev/#evolucion) |
 
@@ -44,9 +44,9 @@ NMC Labs es mi espacio para crear aplicaciones, explorar ideas y compartir mi ev
 
 ### Productos y herramientas · 2026
 
-| Agenda · Soporte técnico · Beta por invitación |
+| Agenda · Intervenciones y soporte técnico |
 | --- |
-| <a href="https://agenda.nmclabs.dev/"><picture class="project-cover"><source media="(prefers-color-scheme: dark)" srcset="https://nmclabs.dev/proyectos/agenda-brand-dark.webp"><img src="https://nmclabs.dev/proyectos/agenda-brand-light.webp" width="1200" height="750" alt="Agenda de NMC Labs con datos ficticios"></picture></a> |
+| <a href="https://agenda.nmclabs.dev/"><picture class="project-cover"><source media="(prefers-color-scheme: dark)" srcset="https://nmclabs.dev/proyectos/agenda-brand-dark.webp?v=2"><img src="https://nmclabs.dev/proyectos/agenda-brand-light.webp?v=2" width="1200" height="750" alt="Inicio de Agenda con una intervención en curso, clientes frecuentes y tareas pendientes"></picture></a> |
 
 | nodo · Herramientas de sistemas |
 | --- |
@@ -92,7 +92,7 @@ Las portadas cambian con el modo claro u oscuro. Cada imagen abre la web del pro
 
 | Proyecto | Qué encontrarás | Enlaces |
 | --- | --- | --- |
-| **Agenda · 2026** | Intervenciones, inventario e historial de equipos por cuenta. [Demo interactiva](https://agenda.nmclabs.dev/demo). | [Agenda](https://agenda.nmclabs.dev/) |
+| **Agenda · 2026** | Registro visitas y asistencias remotas en paralelo, programo mantenimientos y recupero soluciones del historial de cada cliente. [Demo con datos ficticios](https://agenda.nmclabs.dev/demo). | [Agenda](https://agenda.nmclabs.dev/) |
 | **platto · 2026** | Presentación comercial y demo editable de cartas digitales para restaurantes. | [Descubrir platto](https://platto.nmclabs.dev/)|
 | **Puntual · 2026** | Reservas y agenda visual para barberías y peluquerías: reserva rápida, equipo con fotos, clientes, lista de espera, caja demo, recordatorios y página de barbería con fotos propias del local. Demo local y código privado. | [Descubrir Puntual](https://puntual.nmclabs.dev/) |
 | **apunto · 2026** | Talleres de coches y motos: citas, recepción, presupuestos y adicionales, profesionales y elevadores, recambios, historial, cobro presencial, resguardo y mantenimiento. Demo local, avisos simulados y código privado. | [Descubrir apunto](https://apunto.nmclabs.dev/) |
